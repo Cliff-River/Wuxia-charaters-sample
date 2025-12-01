@@ -78,7 +78,6 @@ def select_top_500_random_100(db_path: str = "wuxia_characters.db",
 		conn.close()
 
 # %%
-
 if __name__ == "__main__":
 	# Simple CLI run that prints the sampled DataFrame
 	df = select_top_500_random_100()
