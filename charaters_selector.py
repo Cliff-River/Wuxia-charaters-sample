@@ -70,7 +70,7 @@ def select_top_500_random_100(db_path: str = "wuxia_characters.db",
 		top_df = pd.read_sql_query(query, conn)
 		if top_df.empty:
 			raise RuntimeError("Top-500 selection returned no rows.")
-
+		
 		n = min(100, len(top_df))
 		sample_df = top_df.sample(n=n, random_state=random_seed).reset_index(drop=True)
 		return sample_df
@@ -85,6 +85,6 @@ if __name__ == "__main__":
 	# Print head to keep output concise; uncomment to print all
 	pd.set_option("display.max_columns", None)
 	pd.set_option("display.width", 120)
-	print(df)
+	print(df.tail())
 
 # %%
