@@ -4,7 +4,6 @@ from typing import Optional, List
 import pandas as pd
 
 # %%
-
 def _get_tables(conn: sqlite3.Connection) -> List[str]:
 	cur = conn.cursor()
 	cur.execute("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name;")
