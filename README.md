@@ -8,11 +8,11 @@
 
 ### 📖 Overview
 
-A Python-based database and sampling toolkit for **Chinese Wuxia (martial arts fiction) characters**. This project manages 2000+ character profiles from classic Wuxia novels, providing smart sampling functionality for testing, data generation, and creative applications.
+A Python-based database and sampling toolkit for **Chinese Wuxia (martial arts fiction) characters**. This project manages 300+ character profiles from classic Wuxia novels, providing smart sampling functionality for testing, data generation, and creative applications.
 
 ### ✨ Features
 
-- **Rich Character Database**: 2000+ Wuxia characters with detailed attributes
+- **Rich Character Database**: 300+ Wuxia characters with detailed attributes
   - 姓名 (Name)
   - 绰号 (Nickname/Title)
   - 所属门派 (Sect/School)
@@ -76,7 +76,7 @@ print(df[['姓名', '绰号', '所属门派']])
 
 ```
 .
-├── charaters.json           # Source data (2000+ characters)
+├── charaters.json           # Source data (300+ characters)
 ├── import_to_db.py          # Database initialization script
 ├── charaters_selector.py    # Smart sampling module
 ├── main.py                  # Entry point (placeholder)
@@ -153,11 +153,11 @@ This project is open source. Please check the license file for details.
 
 ### 📖 项目简介
 
-一个基于 Python 的**武侠小说人物数据库与采样工具**。本项目管理着 2000+ 个经典武侠小说人物的详细资料，提供智能采样功能，可用于测试、数据生成等多种应用场景。
+一个基于 Python 的**武侠小说人物数据库与采样工具**。本项目管理着 300+ 个经典武侠小说人物的详细资料，提供智能采样功能，可用于测试、数据生成等多种应用场景。
 
 ### ✨ 功能特性
 
-- **丰富的人物数据库**：收录 2000+ 个武侠人物的详细信息
+- **丰富的人物数据库**：收录 300+ 个武侠人物的详细信息
   - 姓名
   - 绰号
   - 所属门派
