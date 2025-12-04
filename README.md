@@ -8,11 +8,11 @@
 
 ### 📖 Overview
 
-A Python-based database and sampling toolkit for **Chinese Wuxia (martial arts fiction) characters**. This project manages 300+ character profiles from classic Wuxia novels, providing smart sampling functionality for testing, data generation, and creative applications.
+A Python-based database and sampling toolkit for **Chinese Wuxia (martial arts fiction) characters**. This project manages 350+ character profiles from classic Wuxia novels, providing smart sampling functionality for testing, data generation, and creative applications.
 
 ### ✨ Features
 
-- **Rich Character Database**: 300+ Wuxia characters with detailed attributes
+- **Rich Character Database**: 350+ Wuxia characters with detailed attributes
   - 姓名 (Name)
   - 绰号 (Nickname/Title)
   - 所属门派 (Sect/School)
@@ -54,7 +54,7 @@ uv pip install -e .
 python import_to_db.py
 ```
 
-This creates `wuxia_characters.db` from `charaters.json`.
+This creates `wuxia_characters.db` from `characters.csv`.
 
 #### Usage Example
 
@@ -76,7 +76,7 @@ print(df[['姓名', '绰号', '所属门派']])
 
 ```
 .
-├── charaters.json           # Source data (300+ characters)
+├── characters.csv           # Source data (350+ characters)
 ├── import_to_db.py          # Database initialization script
 ├── charaters_selector.py    # Smart sampling module
 ├── main.py                  # Entry point (placeholder)
@@ -91,7 +91,7 @@ print(df[['姓名', '绰号', '所属门派']])
 Creates SQLite database with the following schema:
 
 ```sql
-CREATE TABLE characters (
+CREATE TABLE charaters (
     id INTEGER PRIMARY KEY,
     姓名 TEXT NOT NULL,
     绰号 TEXT,
@@ -108,7 +108,7 @@ CREATE TABLE characters (
 Main function: `sample_charaters(db_path, table, top_n, sample_n, random_seed)`
 
 **Features:**
-- Auto-detects table name (tries `characters`, `charaters`, etc.)
+- Auto-detects table name (tries `charaters`, `characters`, etc.)
 - Intelligently sorts by `知名度等级` (fame level) when available
 - Selects top N records, then randomly samples M from those
 - Returns pandas DataFrame for easy manipulation
@@ -138,7 +138,7 @@ Main function: `sample_charaters(db_path, table, top_n, sample_n, random_seed)`
 ### 🤝 Contributing
 
 Contributions are welcome! Feel free to:
-- Add more characters to `charaters.json`
+- Add more characters to `characters.csv`
 - Enhance sampling algorithms
 - Improve documentation
 - Report bugs or suggest features
@@ -153,11 +153,11 @@ This project is open source. Please check the license file for details.
 
 ### 📖 项目简介
 
-一个基于 Python 的**武侠小说人物数据库与采样工具**。本项目管理着 300+ 个经典武侠小说人物的详细资料，提供智能采样功能，可用于测试、数据生成等多种应用场景。
+一个基于 Python 的**武侠小说人物数据库与采样工具**。本项目管理着 350+ 个经典武侠小说人物的详细资料，提供智能采样功能，可用于测试、数据生成等多种应用场景。
 
 ### ✨ 功能特性
 
-- **丰富的人物数据库**：收录 300+ 个武侠人物的详细信息
+- **丰富的人物数据库**：收录 350+ 个武侠人物的详细信息
   - 姓名
   - 绰号
   - 所属门派
@@ -199,7 +199,7 @@ uv pip install -e .
 python import_to_db.py
 ```
 
-此命令会从 `charaters.json` 创建 `wuxia_characters.db` 数据库。
+此命令会从 `characters.csv` 创建 `wuxia_characters.db` 数据库。
 
 #### 使用示例
 
@@ -221,7 +221,7 @@ print(df[['姓名', '绰号', '所属门派']])
 
 ```
 .
-├── charaters.json           # 源数据文件（2000+ 个人物）
+├── characters.csv           # 源数据文件（350+ 个人物）
 ├── import_to_db.py          # 数据库初始化脚本
 ├── charaters_selector.py    # 智能采样模块
 ├── main.py                  # 程序入口（占位）
@@ -236,7 +236,7 @@ print(df[['姓名', '绰号', '所属门派']])
 创建 SQLite 数据库，表结构如下：
 
 ```sql
-CREATE TABLE characters (
+CREATE TABLE charaters (
     id INTEGER PRIMARY KEY,
     姓名 TEXT NOT NULL,
     绰号 TEXT,
@@ -253,7 +253,7 @@ CREATE TABLE characters (
 主要函数：`sample_charaters(db_path, table, top_n, sample_n, random_seed)`
 
 **功能特点：**
-- 自动检测表名（尝试 `characters`、`charaters` 等）
+- 自动检测表名（尝试 `charaters`、`characters` 等）
 - 当存在 `知名度等级` 字段时智能排序
 - 先选择前 N 条记录，再从中随机抽样 M 条
 - 返回 pandas DataFrame 便于后续处理
@@ -283,7 +283,7 @@ CREATE TABLE characters (
 ### 🤝 贡献指南
 
 欢迎贡献！您可以：
-- 向 `charaters.json` 添加更多人物
+- 向 `characters.csv` 添加更多人物
 - 改进采样算法
 - 完善文档
 - 报告问题或提出功能建议
