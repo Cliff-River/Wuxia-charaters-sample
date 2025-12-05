@@ -1,4 +1,5 @@
 # %% packages
+import random
 import sqlite3
 from typing import Optional, List
 import pandas as pd
@@ -91,7 +92,7 @@ def sample_charaters(db_path: str = "wuxia_characters.db",
 # %%
 if __name__ == "__main__":
 	# Simple CLI run that prints the sampled DataFrame
-	df = sample_charaters()
+	df = sample_charaters(random_seed=random.randint(0, 1_000_000))
 	# Print head to keep output concise; uncomment to print all
 	pd.set_option("display.max_columns", None)
 	pd.set_option("display.width", 120)
