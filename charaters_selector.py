@@ -186,6 +186,6 @@ if __name__ == "__main__":
 	# Print head to keep output concise; uncomment to print all
 	pd.set_option("display.max_columns", None)
 	pd.set_option("display.width", 120)
-	print(df.tail())
+	print(df)
 
 # %%
