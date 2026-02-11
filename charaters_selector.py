@@ -181,7 +181,7 @@ def sample_charaters(db_path: str = "wuxia_characters.db",
 if __name__ == "__main__":
 	# Simple CLI run that prints the sampled DataFrame
 	df = sample_charaters(random_seed=random.randint(0, 1_000_000), filters={
-		"知名作品" : ["天龙八部"],
+		"知名作品" : ["倚天屠龙记"],
 	})
 	# Print head to keep output concise; uncomment to print all
 	pd.set_option("display.max_columns", None)
